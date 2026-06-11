@@ -1,0 +1,56 @@
+body{
+    background-color: aqua;
+}
+.padre{
+    background-color: red;
+    display: grid;
+    grid-template-columns: 2fr 4fr 2fr;
+    grid-template-rows: 1fr 4fr 1fr;
+    grid-template-areas:"titulo titulo titulo"
+                         "menu contenido publicidad"
+                         "footer footer footer"
+}
+.titulo{
+    background-color: chartreuse;
+    grid-area: titulo;
+}
+.menu{
+    background-color: blanchedalmond;
+    grid-area: menu;
+}
+.contenido{
+    background-color: darkturquoise;
+    grid-area: contenido;
+    display: grid;
+    grid-template-rows: 1fr 2fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: "caja1 caja1 caja1 caja1"
+                         "caja2"
+                         "caja4 caja2"
+                         "caja3 caja3 caja3"
+}
+.caja1{
+    background-color: yellow;
+    grid-area: caja1;
+
+}
+.caja2{
+     background-color: yellow;
+    grid-area: caja2;
+}
+.caja3{
+     background-color: yellow;
+    grid-area: caja3;
+}
+.caja4{
+    background-color: yellow;
+    grid-area: caja4;
+}
+.publicidad{
+    background-color: white;
+    grid-area: publicidad;
+}
+.footer{
+    background-color: chartreuse;
+    grid-area: footer;
+}
